@@ -1,0 +1,7 @@
+
+services:
+  - type: worker
+    name: rohini-job-bot
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python jobs_bot.py"

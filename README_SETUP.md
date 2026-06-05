@@ -1,0 +1,1 @@
+Upload to GitHub, deploy on Render, add BOT_TOKEN env var.
